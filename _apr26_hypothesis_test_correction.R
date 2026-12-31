@@ -19,7 +19,7 @@ sweets <- c(99,95,103,100,102,92,100,93,97,101,96,98)
 # # The p-value (0.0001916) is less than the 1% significance level.
 # # We do not have sufficient evidence to reject the Null Hypothesis and  conclude the mean number of sweets is equal to mu = 90
 
-# Perform the correct test
+# (i) Perform the correct test.
 
 sweets <- c(99,95,103,100,102,92,100,93,97,101,96,98)
 
@@ -32,7 +32,7 @@ t.test(sweets, mu=100, alternative="less", conf.level=0.95)
 # Therefore, we have sufficient evidence to reject the null hypothesis.
 # We can conclude that the mean number of sweets is less than 100.
 
-# Outline the corrections you have made, showing your input, code and conclusions clearly.
+# (ii) Outline the corrections you have made, showing your input, code and conclusions clearly.
 # 1. Final data point is incorrect; should be 98 instead of 88
 # 2. Parameter mu should be equal to 100 under the Null Hypothesis
 # 3. The test should be one-sided, not two sided. So, the code should have alternative = "less"
